@@ -1,0 +1,19 @@
+{
+  "name": "eloipa-plugins",
+  "description": "Plugins do Claude Code de eloi-assis.",
+  "owner": { "name": "eloi-assis" },
+  "plugins": [
+    {
+      "name": "parco",
+      "description": "Economia de tokens: regras de trabalho enxuto e um aparador da saída do Bash.",
+      "category": "productivity",
+      "source": { "source": "github", "repo": "eloi-assis/parco" }
+    },
+    {
+      "name": "esteira",
+      "description": "Processo para produto, código e manutenção: caminho por tamanho, piso que não baixa em silêncio, prova em vez de relato.",
+      "category": "development",
+      "source": { "source": "github", "repo": "eloi-assis/esteira" }
+    }
+  ]
+}

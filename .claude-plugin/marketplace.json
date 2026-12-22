@@ -10,6 +10,12 @@
       "source": { "source": "github", "repo": "eloi-assis/parco" }
     },
     {
+      "name": "parco-painel",
+      "description": "Mostra o custo da sessão enquanto ela acontece: idas ao modelo, tokens reenviados e custo estimado; avisa quando o parco corta uma saída do Bash e lembra de /compact.",
+      "category": "productivity",
+      "source": { "source": "git-subdir", "url": "https://github.com/eloi-assis/parco.git", "path": "painel" }
+    },
+    {
       "name": "esteira",
       "description": "Processo para produto, código e manutenção: caminho por tamanho, piso que não baixa em silêncio, prova em vez de relato.",
       "category": "development",

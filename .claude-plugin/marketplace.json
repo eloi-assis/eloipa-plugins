@@ -7,7 +7,7 @@
       "name": "parco",
       "description": "Economia de tokens: regras de trabalho enxuto e um aparador da saída do Bash.",
       "category": "productivity",
-      "source": { "source": "github", "repo": "eloi-assis/parco" }
+      "source": { "source": "url", "url": "https://github.com/eloi-assis/parco.git" }
     },
     {
       "name": "parco-painel",

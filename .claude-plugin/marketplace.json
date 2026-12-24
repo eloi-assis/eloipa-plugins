@@ -20,6 +20,12 @@
       "description": "Processo para produto, código e manutenção: caminho por tamanho, piso que não baixa em silêncio, prova em vez de relato.",
       "category": "development",
       "source": { "source": "github", "repo": "eloi-assis/esteira" }
+    },
+    {
+      "name": "atualizar-skills",
+      "description": "Faz a conta buscar a versão mais nova de parco e esteira quando o dono pede.",
+      "category": "productivity",
+      "source": "./atualizar-skills"
     }
   ]
 }

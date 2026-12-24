@@ -1,0 +1,5 @@
+{
+  "name": "atualizar-skills",
+  "description": "Faz a conta buscar a versão mais nova de parco e esteira quando o dono pede.",
+  "author": { "name": "eloi-assis" }
+}
